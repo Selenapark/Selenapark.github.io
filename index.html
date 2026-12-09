@@ -1,4 +1,267 @@
----
-layout: home
-author_profile: true
----
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Hangyeol (Selena) Park</title>
+  <meta name="description" content="Hangyeol (Selena) Park is a software engineer at Amazon, an AI researcher and the co-founder of ReSync, based in Seattle.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;700&display=swap">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="hero">
+    <img class="hero-photo" src="hero.jpg" width="800" height="800" alt="Hangyeol (Selena) Park under cherry blossoms">
+    <div class="topbar">
+      <div>
+        <h1>Hangyeol (Selena) Park</h1>
+        <p class="place">Seattle, Washington</p>
+      </div>
+      <nav aria-label="Sections">
+        <a href="#about">About</a>
+        <a href="#research">Research</a>
+        <a href="#entrepreneurship">Entrepreneurship</a>
+        <a href="#industry">Industry</a>
+        <a href="#education">Education</a>
+        <a href="#awards">Awards</a>
+        <a href="#talks">Talks</a>
+      </nav>
+    </div>
+    <div class="intro">
+      <p class="title">Engineer &amp; Entrepreneur</p>
+      <ul>
+        <li>Software Development Engineer, Amazon AGI</li>
+        <li>Co-founder &amp; CEO, ReSync</li>
+        <li>Research in LLM training and evaluation</li>
+      </ul>
+      <p class="motto">Using AI to make a better world</p>
+    </div>
+  </header>
+
+  <div class="page">
+  <main>
+    <h2 id="about">About</h2>
+    <div class="bio">
+      <p>I'm a software engineer at Amazon in Seattle. Since 2022, I've built AI systems at AWS scale, from speech recognition for Amazon Bedrock to multimodal search over autonomous driving data.</p>
+      <p>Outside my day job, I research how to train large language models faster and evaluate them more reliably. I also co-founded <a href="https://weresync.com/">ReSync</a>, which helps shift workers manage fatigue.</p>
+      <p>I studied computer science and applied mathematics at the <a href="https://www.albany.edu/">University at Albany</a>.</p>
+
+      <!-- Icons: Bootstrap Icons 1.11.3, MIT License, Copyright (c) 2019-2024 The Bootstrap Authors.
+           https://github.com/twbs/icons/blob/v1.11.3/LICENSE -->
+      <p class="links">
+        <a href="mailto:selenapark77@gmail.com"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M.05 3.555A2 2 0 0 1 2 2h12a2 2 0 0 1 1.95 1.555L8 8.414zM0 4.697v7.104l5.803-3.558zM6.761 8.83l-6.57 4.027A2 2 0 0 0 2 14h12a2 2 0 0 0 1.808-1.144l-6.57-4.027L8 9.586zm3.436-.586L16 11.801V4.697z"/></svg>Email</a>
+        <a href="https://www.linkedin.com/in/hangyeol-park/"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M0 1.146C0 .513.526 0 1.175 0h13.65C15.474 0 16 .513 16 1.146v13.708c0 .633-.526 1.146-1.175 1.146H1.175C.526 16 0 15.487 0 14.854zm4.943 12.248V6.169H2.542v7.225zm-1.2-8.212c.837 0 1.358-.554 1.358-1.248-.015-.709-.52-1.248-1.342-1.248S2.4 3.226 2.4 3.934c0 .694.521 1.248 1.327 1.248zm4.908 8.212V9.359c0-.216.016-.432.08-.586.173-.431.568-.878 1.232-.878.869 0 1.216.662 1.216 1.634v3.865h2.401V9.25c0-2.22-1.184-3.252-2.764-3.252-1.274 0-1.845.7-2.165 1.193v.025h-.016l.016-.025V6.169h-2.4c.03.678 0 7.225 0 7.225z"/></svg>LinkedIn</a>
+        <a href="https://scholar.google.com/citations?user=osXEQvMAAAAJ&amp;hl=en"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8.211 2.047a.5.5 0 0 0-.422 0l-7.5 3.5a.5.5 0 0 0 .025.917l7.5 3a.5.5 0 0 0 .372 0L14 7.14V13a1 1 0 0 0-1 1v2h3v-2a1 1 0 0 0-1-1V6.739l.686-.275a.5.5 0 0 0 .025-.917z"/><path d="M4.176 9.032a.5.5 0 0 0-.656.327l-.5 1.7a.5.5 0 0 0 .294.605l4.5 1.8a.5.5 0 0 0 .372 0l4.5-1.8a.5.5 0 0 0 .294-.605l-.5-1.7a.5.5 0 0 0-.656-.327L8 10.466z"/></svg>Google Scholar</a>
+        <!-- MORE LINKS: replace the placeholder address, then move the link above this comment.
+        <a href="https://github.com/USERNAME"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27s1.36.09 2 .27c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8"/></svg>GitHub</a>
+        <a href="resume.pdf"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M9.293 0H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h8a2 2 0 0 0 2-2V4.707A1 1 0 0 0 13.707 4L10 .293A1 1 0 0 0 9.293 0M9.5 3.5v-2l3 3h-2a1 1 0 0 1-1-1M4.5 9a.5.5 0 0 1 0-1h7a.5.5 0 0 1 0 1zM4 10.5a.5.5 0 0 1 .5-.5h7a.5.5 0 0 1 0 1h-7a.5.5 0 0 1-.5-.5m.5 2.5a.5.5 0 0 1 0-1h4a.5.5 0 0 1 0 1z"/></svg>CV</a>
+        -->
+      </p>
+      <p class="interests">Research interests: artificial intelligence, machine learning, natural language processing</p>
+    </div>
+
+    <h2 id="research">Research</h2>
+    <h3 class="subhead">Papers</h3>
+    <ol class="papers">
+      <li>
+        <b>Playbook-Grounded Agentic Skill Optimization for Automatic E-Commerce Content Creation</b><br>
+        S.-J. Kim, <b>Hangyeol Park</b><br>
+        <i>Unpublished extended abstract, 2026</i>
+      </li>
+    </ol>
+
+    <h3 class="subhead">Projects</h3>
+    <article>
+      <h4>Efficient quantum layer training for LLMs</h4>
+      <p class="where">2026 · Paper under review</p>
+      <p>Hybrid quantum–classical language models usually simulate each quantum circuit separately for every token. I'm co-developing a method that builds each quantum layer's matrix once per training step and reuses it across all tokens, making training substantially faster and more memory-efficient.</p>
+    </article>
+
+    <article>
+      <h4>Playbook-grounded agentic skill optimization</h4>
+      <p class="where">With S.-J. Kim, Applied Scientist at Amazon · 2026 · <a href="https://aws.amazon.com/blogs/machine-learning/how-amazon-marketplace-evaluates-content-quality-with-amazon-sagemaker-ai/">Related AWS blog</a></p>
+      <p>When quality depends on outside rules, prompt optimizers drift toward whatever an LLM judge prefers. I framed this as the <i>missing evaluation signal problem</i>. I froze an evaluation rubric built from 28 verified sources, so improvements come from the skill and not from evaluator drift, and built a vision-language model judge inside the GEPA optimization loop. I applied this approach to e-commerce product content.</p>
+    </article>
+
+    <article>
+      <h4>Reliable evaluation for medical reasoning LLMs</h4>
+      <p class="where">With S.-J. Kim, Applied Scientist at Amazon · 2026 – present</p>
+      <p>I'm researching process-level verification for medical reasoning, where step-level reward models such as <a href="https://aclanthology.org/2025.emnlp-main.837/">Med-PRM</a> score each reasoning step instead of only the final answer. I'm studying how imperfect step-level judges distort iterative LLM optimization, and which verification strategies separate real gains from evaluator bias.</p>
+    </article>
+
+    <article>
+      <h4 class="org"><img src="ualbany-icon.png" width="24" height="24" alt="">Cryo-electron tomography tools</h4>
+      <p class="where">Research Software Assistant, The RNA Institute, University at Albany · Advisor: Professor Haixin Sui · Jan – May 2022</p>
+      <p>I built Python tools to parse, validate and convert cryo-electron tomography metadata, supporting reproducible 3D reconstruction for structural cell biology research.</p>
+    </article>
+
+    <h2 id="entrepreneurship">Entrepreneurship</h2>
+
+    <article class="featured">
+      <div>
+        <div class="title-row">
+          <h3 class="org-title"><a class="org" href="https://weresync.com/"><img src="resync-icon.png" width="28" height="28" alt="">ReSync</a></h3>
+          <span class="note">Selected for Y Combinator interview (Fall 2026)</span>
+        </div>
+        <p class="role">Co-founder &amp; CEO · 2026 – present</p>
+        <p>ReSync is an AI startup building fatigue management for shift workers, starting with night-shift nurses. It turns sleep and circadian models into adaptive sleep, nap, caffeine and light recommendations that fit real shift schedules.</p>
+        <p>I lead technical architecture, prototyping, user discovery and B2B pilot design. I created the sleep prediction engine and the AI notification system.</p>
+        <p><a href="https://weresync.com/">Visit ReSync</a></p>
+      </div>
+      <div class="demo">
+        <video id="demo" poster="resync-app.jpg" width="366" height="858" autoplay muted loop playsinline preload="metadata" aria-label="ReSync app demo: choosing a sleep plan, then getting a new plan after adding a training session">
+          <source src="resync-demo.mp4" type="video/mp4">
+        </video>
+      </div>
+    </article>
+
+    <h2 id="industry">Industry</h2>
+    <h3 class="org-title"><a class="org" href="https://aws.amazon.com/"><img src="aws-icon.png" width="28" height="28" alt="">Amazon Web Services and Amazon AGI</a></h3>
+    <p class="role">Software Development Engineer · Jul 2022 – present</p>
+
+    <article>
+      <h4>Speech and foundation model inference</h4>
+      <p class="where">Amazon Bedrock Data Automation and Amazon Transcribe · Nov 2024 – 2026</p>
+      <p>I launched the GPU speech recognition and diarization pipeline for Amazon Bedrock Data Automation in 2025. I designed its model hosting and deployment pipelines across AWS regions, with blue/green and rolling releases and automatic rollback.</p>
+      <p>Before launch, I led load and stress testing, which showed that capacity was limited by server concurrency rather than the GPU. I used the results to design autoscaling. I also delivered tag-based authorization in six weeks, unblocking the service's <a href="https://aws.amazon.com/about-aws/whats-new/2025/03/amazon-bedrock-data-automation-generally-available/">general availability launch</a>.</p>
+      <p>For Amazon Transcribe, which supports more than 100 languages and has transcribed nearly half a billion hours of audio, I led the evaluation of a new neural speaker diarization model.</p>
+    </article>
+
+    <article>
+      <h4>Amazon Q Business integrations</h4>
+      <p class="where">Launched at AWS re:Invent 2024 · Apr – Nov 2024</p>
+      <p>I designed the authentication layer for the Slack and Microsoft Teams integrations of <a href="https://aws.amazon.com/q/business/">Amazon Q Business</a>, which launched at AWS re:Invent 2024. I also prototyped a browser-based generative AI assistant that lets Amazon employees search internal company resources through chat.</p>
+      <p class="sources"><a href="https://aws.amazon.com/blogs/aws/enhance-your-productivity-with-new-extensions-and-integrations-in-amazon-q-business/">Launch post</a> · <a href="https://docs.aws.amazon.com/amazonq/latest/qbusiness-ug/slack.html">Documentation</a> · <a href="https://aws.amazon.com/about-aws/whats-new/2025/03/upgrades-amazon-q-business-slack-teams-integrations/">2025 update</a></p>
+    </article>
+
+    <article>
+      <h4>Multimodal search for autonomous driving data</h4>
+      <p class="where">Showcased at AWS re:Invent 2023 and CES 2024 · May 2023 – Apr 2024</p>
+      <p>I built the vision-language embedding module, an OpenCLIP dual encoder, for a new multimodal search product over petabyte-scale autonomous driving data. It turned scene searches that took days into minutes. I also redesigned the search and preview APIs to reduce response time, and led the operational readiness review for the private beta.</p>
+      <p class="sources"><a href="https://aws.amazon.com/blogs/industries/recap-of-aws-reinvent-2023-for-the-automotive-and-manufacturing-industry">re:Invent 2023 recap</a> · <a href="https://www.cnbc.com/2023/09/05/bmw-to-use-amazon-cloud-to-build-its-driverless-features-for-new-evs.html">Industry context (CNBC)</a></p>
+    </article>
+
+    <article>
+      <h4>Real-time fraud detection</h4>
+      <p class="where">Amazon Fraud Detector · Jul 2022 – May 2023</p>
+      <p>I led frontend development of customer-managed risk lists, a new resource that fraud rules reference by name. Lists hold up to 100,000 values and update without republishing rules, lifting the previous 4 KB rule limit. The feature launched in six regions. I also extended the public list API and built integration tests for rule association and tag-based access control.</p>
+    </article>
+
+    <h2 id="education">Education</h2>
+    <h3 class="org-title"><a class="org" href="https://www.albany.edu/"><img src="ualbany-icon.png" width="28" height="28" alt="">University at Albany, State University of New York</a></h3>
+    <p class="role">B.S. in Computer Science and Applied Mathematics · May 2022</p>
+    <p>GPA 3.8 / 4.0</p>
+
+    <h2 id="awards">Honors &amp; Awards</h2>
+    <ul class="awards">
+      <li><b>Top 3 Capstone Project Award</b>, Computer Science Department, University at Albany (2022), for a campus resource-discovery platform serving more than 17,000 students</li>
+      <li><b>Summa Cum Laude</b>, University at Albany (2022)</li>
+      <li><b>Presidential Honors Society</b>, University at Albany (2022)</li>
+      <li><b>Dean's List</b>, University at Albany (2019–2022)</li>
+    </ul>
+
+    <h2 id="talks">Talks &amp; Service</h2>
+    <ul class="talks">
+      <li>
+        <b>Industry mentor, KOTRA Silicon Valley Project</b><br>
+        <span class="where">2026 K-Capstone Challenge, Office of Korean Education in Seattle and KSEA · Dec 2026 – present</span><br>
+        Mentoring a student team building an AI supply-chain risk platform for <a href="https://www.kotra.or.kr/siliconvalley/subList/40000000683">KOTRA Silicon Valley</a>, Korea's trade and investment agency.
+      </li>
+      <li>
+        <b>Invited talk: "How Industry Is Putting Frontier AI to Work"</b><br>
+        <span class="where"><a href="https://qsopurdue.org/qiskit-fall-fest">Qiskit Fall Fest 2026</a>, Purdue University · Oct 2026</span>
+      </li>
+      <li>
+        <b>Hackathon judge</b><br>
+        <span class="where">Qiskit Fall Fest 2026, Purdue University · Oct 2026</span>
+      </li>
+      <li>
+        <b>Mentoring</b><br>
+        Helped a new Amazon team member ramp up on system design and team operations (2025). Volunteer career mentor to a University of Washington student through the Changbal Mentoring Program (2025). Mentor for international students in the UAlbany Intensive English Language Program (2022).
+      </li>
+    </ul>
+  </main>
+  </div>
+  <script>
+    // Show the browser's video controls only when the demo doesn't play by itself.
+    (function () {
+      var video = document.getElementById("demo");
+      if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+        video.removeAttribute("autoplay");
+        video.pause();
+        video.controls = true;
+        return;
+      }
+      var attempt = video.play();
+      if (attempt) {
+        attempt.catch(function (error) {
+          if (error.name === "NotAllowedError") video.controls = true;
+        });
+      }
+    })();
+  </script>
+  <script>
+    // Fade content in the first time it scrolls into view.
+    // Only content below the screen is hidden, so the page stays readable without this script.
+    (function () {
+      if (!("IntersectionObserver" in window)) return;
+      if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+
+      var observer = new IntersectionObserver(function (entries) {
+        entries.forEach(function (entry) {
+          if (!entry.isIntersecting) return;
+          entry.target.classList.add("shown");
+          observer.unobserve(entry.target);
+        });
+      }, { rootMargin: "0px 0px -40px 0px" });
+
+      document.querySelectorAll("main > *").forEach(function (item) {
+        if (item.getBoundingClientRect().top < window.innerHeight) return;
+        item.classList.add("reveal");
+        observer.observe(item);
+      });
+    })();
+  </script>
+  <script>
+    // Hold the photo in place and fade it while the page slides over it.
+    (function () {
+      if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+      var hero = document.querySelector(".hero");
+      var page = document.querySelector(".page");
+      var waiting = false;
+
+      function fade() {
+        waiting = false;
+        var box = hero.getBoundingClientRect();
+        // How much of the top section the page is covering, from 0 to 1
+        var covered = (box.bottom - page.getBoundingClientRect().top) / Math.min(box.height, window.innerHeight);
+        covered = Math.max(0, Math.min(1, covered));
+        hero.style.opacity = 1 - 0.75 * covered;
+      }
+      function requestFade() {
+        if (waiting) return;
+        waiting = true;
+        requestAnimationFrame(fade);
+      }
+      function measure() {
+        // style.css uses this height so tall top sections scroll fully into view before holding.
+        hero.style.setProperty("--hero-height", hero.offsetHeight + "px");
+        requestFade();
+      }
+
+      measure();
+      if ("ResizeObserver" in window) new ResizeObserver(measure).observe(hero);
+      window.addEventListener("resize", measure);
+      window.addEventListener("scroll", requestFade, { passive: true });
+
+      // If someone tabs back to the menu while the page covers it, bring it into view.
+      hero.addEventListener("focusin", function (event) {
+        if (window.scrollY > 0 && event.target.matches(":focus-visible")) {
+          window.scrollTo({ top: 0, behavior: "instant" });
+        }
+      });
+    })();
+  </script>
+</body>
+</html>
